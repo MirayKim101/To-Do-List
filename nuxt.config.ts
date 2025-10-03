@@ -5,6 +5,7 @@ export default defineNuxtConfig({
     modules: ['@nuxt/ui', '@peterbud/nuxt-query','@pinia/nuxt'],
     css: ['~/assets/css/main.css'],
 
+
     nuxtQuery: {
         autoImports: ['useQuery', 'useMutation','useQueryClient'],
         devtools: true,
@@ -16,4 +17,5 @@ export default defineNuxtConfig({
             },
         },
     },
+
 })
